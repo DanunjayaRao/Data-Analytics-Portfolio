@@ -1,0 +1,33 @@
+pizza_type_id,name,category
+hawaiian,The Hawaiian Pizza,Classic
+classic_dlx,The Classic Deluxe Pizza,Classic
+five_cheese,The Five Cheese Pizza,Veggie
+ital_supr,The Italian Supreme Pizza,Supreme
+mexicana,The Mexicana Pizza,Veggie
+thai_ckn,The Thai Chicken Pizza,Chicken
+prsc_argla,The Prosciutto and Arugula Pizza,Supreme
+bbq_ckn,The Barbecue Chicken Pizza,Chicken
+the_greek,The Greek Pizza,Classic
+spinach_supr,The Spinach Supreme Pizza,Supreme
+green_garden,The Green Garden Pizza,Veggie
+ital_cpcllo,The Italian Capocollo Pizza,Classic
+spicy_ital,The Spicy Italian Pizza,Supreme
+spin_pesto,The Spinach Pesto Pizza,Veggie
+veggie_veg,The Vegetables + Vegetables Pizza,Veggie
+southw_ckn,The Southwest Chicken Pizza,Chicken
+cali_ckn,The California Chicken Pizza,Chicken
+pepperoni,The Pepperoni Pizza,Classic
+ckn_pesto,The Chicken Pesto Pizza,Chicken
+big_meat,The Big Meat Pizza,Classic
+soppressata,The Soppressata Pizza,Supreme
+four_cheese,The Four Cheese Pizza,Veggie
+napolitana,The Napolitana Pizza,Classic
+calabrese,The Calabrese Pizza,Supreme
+ital_veggie,The Italian Vegetables Pizza,Veggie
+mediterraneo,The Mediterranean Pizza,Veggie
+peppr_salami,The Pepper Salami Pizza,Supreme
+spinach_fet,The Spinach and Feta Pizza,Veggie
+sicilian,The Sicilian Pizza,Supreme
+ckn_alfredo,The Chicken Alfredo Pizza,Chicken
+pep_msh_pep,"The Pepperoni, Mushroom, and Peppers Pizza",Classic
+brie_carre,The Brie Carre Pizza,Supreme
