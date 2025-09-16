@@ -1,0 +1,42 @@
+# Sales Analytics Project 📊
+
+## 📌 Overview
+This project focuses on analyzing sales performance using **SQL** for data exploration and **Power BI** for visualization.  
+It helps in understanding revenue trends, product performance, and regional sales.
+
+---
+
+## ⚙️ Tech Stack
+- **MySQL** – database with transactions and sales data  
+- **SQL Queries** – for extracting insights  
+- **Power BI** – interactive dashboards and KPIs  
+
+---
+
+## 📂 Project Files
+- `database/db_dumped_version_2.sql` → SQL dump (database + inserted data)  
+- `sql/sales.sql` → All SQL queries used for analysis  
+- `dashboard/Sales_Analysis.pbix` → Power BI dashboard  
+- `dashboard/screenshot/` → Preview image of dashboard  
+
+---
+
+## 📊 Key Insights
+From the analysis, we can see:
+- ✅ Total Sales and Quantity sold  
+- ✅ Sales trends by Year & Month  
+- ✅ Top performing markets and product types  
+- ✅ Regional sales distribution  
+
+---
+
+## 📸 Dashboard Preview
+Here are a few snapshots of the Power BI dashboard:
+
+![Overview](dashboard/screenshots/overview.png)  
+---
+
+## 🚀 How to Use
+1. Import the SQL dump:
+   ```bash
+   mysql -u username -p database_name < db_dumped_version_2.sql
